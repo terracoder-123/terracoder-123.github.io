@@ -2928,7 +2928,7 @@
 
     <div class="hero-contact-strip">
       <a href="mailto:althafrismy01@gmail.com" class="contact-item"><span class="dot"></span>althafrismy01@gmail.com</a>
-      <a href="https://linkedin.com/in/althaf-rismy-9149b8447" target="_blank" class="contact-item"><span class="dot"></span>LinkedIn</a>
+      <a href="https://linkedin.com/in/althaf-rismy-9149b8447" target="_blank" rel="noopener" class="contact-item"><span class="dot"></span>LinkedIn</a>
     </div>
   </div>
 
@@ -3171,6 +3171,54 @@
   <h2 class="section-title reveal">Analytics &amp;<br>Research Work</h2>
 
   <div class="project-list">
+    <div class="project-card" data-project="ai-skills-lab" tabindex="0" role="button" aria-label="Open case study: AI Skills Lab">
+      <div>
+        <div class="project-meta">2026 · Personal Project</div>
+        <h3>AI Skills Lab — Free Course on Safe AI &amp; Better Prompts</h3>
+        <ul class="project-bullets">
+          <li>Built a free, no-account course on using AI safely and writing better prompts: 24 lessons across 4 levels with 72 quiz questions.</li>
+          <li>Added practice tools: a Safe or Not? game, a Prompt Library, a Prompt Builder with a CRAFT checker, and an offline AI tutor that answers from the course content in the browser.</li>
+          <li>Added XP, daily streaks, a progress dashboard, a printable certificate, and a crawlable SEO page for every lesson, with progress kept in the browser and no tracking.</li>
+        </ul>
+        <div class="skill-tags" style="margin-top:1.2rem;">
+          <span class="tag">JavaScript</span>
+          <span class="tag">Three.js</span>
+          <span class="tag">WebGL</span>
+          <span class="tag">Firebase Hosting</span>
+          <span class="tag">SEO</span>
+        </div>
+        <div class="project-actions" style="margin-top:1.2rem;">
+          <a href="https://ai-skills-lab-ar26.web.app" target="_blank" rel="noopener" class="project-link"><i data-lucide="external-link"></i><span>Live Site</span></a>
+          <a href="https://github.com/terracoder-123/ai-skills-lab" target="_blank" rel="noopener" class="project-link"><i data-lucide="github"></i><span>View Code</span></a>
+        </div>
+      </div>
+      <span class="project-badge badge-dev">Dev</span>
+    </div>
+
+    <div class="project-card" data-project="gnn-churn" tabindex="0" role="button" aria-label="Open case study: GNN Churn Prediction">
+      <div>
+        <div class="project-meta">2026 · Personal Project</div>
+        <h3>GNN Churn Prediction — Graph Neural Network on Telco Data</h3>
+        <ul class="project-bullets">
+          <li>Modelled telecom customers as nodes in a call-relationship graph and trained a GraphSAGE model (PyTorch Geometric) to predict churn from neighbour influence.</li>
+          <li>Compared it against an XGBoost baseline that sees no graph context.</li>
+          <li>Served predictions through a FastAPI backend with a React and D3 dashboard.</li>
+        </ul>
+        <div class="skill-tags" style="margin-top:1.2rem;">
+          <span class="tag">PyTorch Geometric</span>
+          <span class="tag">GraphSAGE</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">React</span>
+          <span class="tag">D3.js</span>
+          <span class="tag">Python</span>
+        </div>
+        <div class="project-actions" style="margin-top:1.2rem;">
+          <a href="https://github.com/terracoder-123/gnn-churn-portfolio" target="_blank" rel="noopener" class="project-link"><i data-lucide="github"></i><span>View Code</span></a>
+        </div>
+      </div>
+      <span class="project-badge badge-research">Research</span>
+    </div>
+
     <div class="project-card" data-project="graph-criminal" tabindex="0" role="button" aria-label="Open case study: Graph Representation of Personal and Criminal Networks">
       <div>
         <div class="project-meta">Jul 2024 – Jul 2025 · MIT Australia · Capstone</div>
@@ -3253,7 +3301,7 @@
           <span class="tag">Plotly</span>
         </div>
         <div class="project-actions" style="margin-top:1.2rem;">
-          <a href="https://github.com/terracoder-123/jarvis" target="_blank" class="project-link"><i data-lucide="github"></i><span>View Code</span></a>
+          <a href="https://github.com/terracoder-123/jarvis" target="_blank" rel="noopener" class="project-link"><i data-lucide="github"></i><span>View Code</span></a>
         </div>
       </div>
       <span class="project-badge badge-research">Research</span>
@@ -3405,7 +3453,7 @@
       <div class="contact-card-label">Email</div>
       <div class="contact-card-value">althafrismy01@gmail.com</div>
     </a>
-    <a href="https://linkedin.com/in/althaf-rismy-9149b8447" target="_blank" class="contact-card reveal">
+    <a href="https://linkedin.com/in/althaf-rismy-9149b8447" target="_blank" rel="noopener" class="contact-card reveal">
       <div class="contact-card-icon"><i data-lucide="linkedin"></i></div>
       <div class="contact-card-label">LinkedIn</div>
       <div class="contact-card-value">althaf-rismy</div>
@@ -5154,6 +5202,43 @@
         lessons: 'Documentation written *while* you build is 10× better than documentation written after. The act of writing it down catches design holes you\'d otherwise ship.',
         stack: ['Windows Server 2022','Active Directory','DNS','DHCP','Group Policy','Backup'],
         actions: [],
+      },
+      'ai-skills-lab': {
+        eyebrow: '// CASE STUDY · PERSONAL',
+        title: 'AI Skills Lab — Free Course on Safe AI & Better Prompts',
+        overview: 'A free, friendly course on using AI safely and writing better prompts, from beginner to pro, built for kids, students, parents, teachers and professionals.',
+        problem: 'Most people use AI tools without knowing how to prompt well or what private information to keep out of them, and few free resources teach both in a way that suits every age.',
+        approach: [
+          'Wrote 24 lessons in 4 levels, each with a plain-language summary, read-aloud, diagrams, a weak-versus-strong prompt comparison and a quiz.',
+          'Built practice tools: a Safe or Not? game, a Prompt Library, a Prompt Builder with a CRAFT checker and private-data warnings, and a glossary.',
+          'Added an offline AI tutor, Kai, who answers from the course content in the browser, plus XP, streaks, badges and a printable certificate.',
+          'Generated a crawlable page for every lesson with canonical URLs, Open Graph tags, schema.org data and a sitemap.',
+        ],
+        outcome: 'A live course with no accounts, no tracking and no backend. Progress is saved in the visitor\'s own browser.',
+        lessons: 'Keeping everything static and client-side made the site cheap to host and easy to keep private, and a build step for the SEO pages keeps content and search pages in sync.',
+        stack: ['JavaScript','Three.js','WebGL','Firebase Hosting','GitHub Pages','SEO'],
+        actions: [
+          { label: '<i data-lucide="external-link"></i><span>Live Site</span>', url: 'https://ai-skills-lab-ar26.web.app', primary: true },
+          { label: '<i data-lucide="github"></i><span>View Code</span>', url: 'https://github.com/terracoder-123/ai-skills-lab' },
+        ],
+      },
+      'gnn-churn': {
+        eyebrow: '// CASE STUDY · PERSONAL',
+        title: 'GNN Churn Prediction — Graph Neural Network on Telco Data',
+        overview: 'A churn-prediction project that uses a Graph Neural Network so each customer\'s prediction can draw on the people they are connected to.',
+        problem: 'Churn spreads socially: a customer whose contacts are leaving is more likely to leave. A traditional model treats each customer independently and cannot see that signal.',
+        approach: [
+          'Built a customer graph from the Telco data, with edges representing call relationships.',
+          'Trained a GraphSAGE model in PyTorch Geometric that aggregates neighbour features.',
+          'Kept an XGBoost model with no graph context as the baseline for comparison.',
+          'Exposed the model through a FastAPI backend and a React and D3 dashboard.',
+        ],
+        outcome: 'A working end-to-end pipeline from data to graph to model to API to dashboard. See the repository for the evaluation results.',
+        lessons: 'Graph structure adds information that per-customer features cannot, so the comparison against a non-graph baseline is what shows whether it helps.',
+        stack: ['PyTorch Geometric','GraphSAGE','XGBoost','FastAPI','React','D3.js','Python'],
+        actions: [
+          { label: '<i data-lucide="github"></i><span>View Code</span>', url: 'https://github.com/terracoder-123/gnn-churn-portfolio', primary: true },
+        ],
       },
       'jarvis': {
         eyebrow: '// CASE STUDY · PERSONAL',
