@@ -84,7 +84,9 @@
       "helpdesk": 22,
       "desktop support": 22,
       "systems administrator": 16,
-      "system administrator": 16
+      "system administrator": 16,
+      "it infrastructure": 18,
+      "end user computing": 18
     },
     "body_terms": {
       "python": 6, "sql": 6, "pandas": 5, "excel": 3, "statistic": 4,
