@@ -668,5 +668,65 @@
     "company": "MAAS Group",
     "location": "Lidcombe, Sydney NSW",
     "url": "https://www.seek.com.au/job/95802226"
+  },
+  {
+    "key": "reporting analyst|thomas foods international",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "seek",
+    "title": "Reporting Analyst",
+    "company": "Thomas Foods International",
+    "location": "Rose Park, Adelaide SA",
+    "url": "https://www.seek.com.au/job/96345896"
+  },
+  {
+    "key": "service desk analyst|nri new zealand",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "seek",
+    "title": "Service Desk Analyst",
+    "company": "NRI Australia & New Zealand",
+    "location": "Adelaide SA",
+    "url": "https://www.seek.com.au/job/96326776"
+  },
+  {
+    "key": "graduate data engineer|news corp",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "seek",
+    "title": "Graduate Data Engineer",
+    "company": "News Corp",
+    "location": "Surry Hills, Sydney NSW",
+    "url": "https://www.seek.com.au/job/96393883"
+  },
+  {
+    "key": "junior insights analyst|outline global",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "seek",
+    "title": "Junior Insights Analyst",
+    "company": "Outline Global",
+    "location": "Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96354132"
+  },
+  {
+    "key": "junior it support engineer level 1|matrium technologies",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "seek",
+    "title": "Junior IT Support Engineer (Level 1)",
+    "company": "Matrium Technologies Pty Ltd",
+    "location": "Norwest, Sydney NSW",
+    "url": "https://www.seek.com.au/job/96355808"
+  },
+  {
+    "key": "cadet it support|bouygues construction",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "seek",
+    "title": "Cadet - IT Support",
+    "company": "Bouygues Construction",
+    "location": "Sydney NSW",
+    "url": "https://www.seek.com.au/job/96430269"
   }
 ]
