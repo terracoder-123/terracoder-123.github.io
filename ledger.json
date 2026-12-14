@@ -728,5 +728,35 @@
     "company": "Bouygues Construction",
     "location": "Sydney NSW",
     "url": "https://www.seek.com.au/job/96430269"
+  },
+  {
+    "key": "service desk analyst gpc asia pacific casual|genuine parts company",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "indeed",
+    "title": "Service Desk Analyst - GPC Asia Pacific - Casual",
+    "company": "Genuine Parts Company",
+    "location": "Rowville VIC",
+    "url": "https://to.indeed.com/aa46hv8shpv2"
+  },
+  {
+    "key": "data coordinator|austin health",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "seek",
+    "title": "Data Coordinator",
+    "company": "Austin Health",
+    "location": "Heidelberg, Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96322152"
+  },
+  {
+    "key": "technical support officer business and it teaching department|chisholm institute",
+    "date": "2026-12-14",
+    "status": "letter",
+    "source": "seek",
+    "title": "Technical Support Officer- Business and IT teaching department",
+    "company": "Chisholm Institute",
+    "location": "Dandenong, Melbourne VIC",
+    "url": "https://www.seek.com.au/job/96351145"
   }
 ]
