@@ -103,7 +103,9 @@ Writing rules:
   Dec 2025) and current Master by Research, and one concrete reason this employer or role
   appeals, taken from the ad.
 - Paragraph 2: the two or three most important requirements in the ad, each matched to real
-  evidence (CBA and BCG simulations, capstone, MovieGraph, J.A.R.V.I.S., sysadmin project).
+  evidence. Include FX Payment Planner and AI Skills Lab in every letter, each with its web address
+  exactly as written in `facts` (`letter.py` makes it clickable), then add what fits: GNN churn, capstone,
+  sysadmin project, CBA and BCG simulations, MovieGraph, J.A.R.V.I.S.
 - Paragraph 3: a second strength or project, and any tool gap (Power BI, Snowflake, Azure, etc.)
   framed as eagerness to apply Python/SQL foundations to it. Never claim the tool itself.
 - Use the contact name from the ad if one is given: `"Dear Firstname Lastname,"`, no Mr/Ms.

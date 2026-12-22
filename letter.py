@@ -36,6 +36,7 @@ from docx.oxml.ns import qn
 from docx.shared import Pt, RGBColor, Twips
 
 import hunt
+import resume
 
 NAVY = RGBColor(0x1F, 0x38, 0x64)
 GREY = RGBColor(0x40, 0x40, 0x40)
@@ -55,13 +56,11 @@ def para(doc, text, *, size=11, bold=False, color=None, after=0, line=None, alig
     if line:
         pf.line_spacing = line / 240
     p.alignment = align
-    r = p.add_run(text)
-    r.font.name = "Calibri"
-    r._element.rPr.rFonts.set(qn("w:eastAsia"), "Calibri")
-    r.font.size = Pt(size)
-    r.font.bold = bold
-    if color:
-        r.font.color.rgb = color
+    for part in re.split("(" + "|".join(map(re.escape, resume.LINKS.values())) + ")", text):
+        if part in resume.LINKS.values():
+            resume.link(p, part, size=size)
+        elif part:
+            resume.run(p, part, size=size, bold=bold, color=color)
     return p
 
 

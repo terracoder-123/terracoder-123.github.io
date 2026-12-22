@@ -127,9 +127,14 @@
       "Statistical analysis, data cleaning, exploratory analysis, data visualisation",
       "Flask, FastAPI, Socket.IO, Vis.js, web development",
       "Java, C, C++",
-      "Windows Server 2022, Active Directory, DNS, DHCP"
+      "Windows Server 2022, Active Directory, DNS, DHCP",
+      "PyTorch Geometric, XGBoost (GNN churn project)",
+      "React, JavaScript, Firebase, GitHub Actions (FX Payment Planner, AI Skills Lab)"
     ],
     "projects": [
+      "FX Payment Planner (personal project, 2026 - present, live at fx-payment-planner-afd7.web.app): web app that helps importers decide when to buy foreign currency for supplier invoices and shows the margin their bank charges. Buying plans backtested on 10+ years of daily exchange rates; extra signals tested on both halves of the history before use. Python (FastAPI, NumPy), React, Firebase; user access, scheduled daily jobs, email alerts, daily database backups with a documented restore process, 100+ automated tests, GitHub Actions deployments. It does not predict rates or guarantee savings; never say it does, and do not claim user numbers.",
+      "AI Skills Lab (personal project, 2026, live at ai-skills-lab.online/learn): free online course on using AI safely and writing better prompts, 24 lessons across 4 levels with 72 quiz questions, practice games, a prompt builder and an in-browser AI tutor. Plain-language lessons on private information, AI scams, deepfakes and checking AI answers. JavaScript, Three.js, Firebase Hosting. Do not claim learner numbers.",
+      "GNN Churn Prediction (personal project, 2026, github.com/terracoder-123/gnn-churn-portfolio): telecom customers modelled as a call-relationship graph; GraphSAGE model (PyTorch Geometric) to predict churn with an XGBoost baseline for comparison; FastAPI backend with a React and D3 dashboard. Do not quote accuracy figures.",
       "Capstone research (MIT, Jul 2024 - Jul 2025): graph representation of personal and criminal networks. Social network analysis in Neo4j and ArangoDB; community detection and degree/betweenness/closeness centrality to find influential nodes and hidden structures; findings communicated to a non-technical audience.",
       "MovieGraph (MIT, 2024 - 2025): graph-based movie discovery and recommendation system. Python Flask backend, live TMDb API data, interactive Vis.js visualisation, pathfinding algorithms for a foundational recommendation engine.",
       "J.A.R.V.I.S. (personal project): voice-first multi-modal AI assistant in Python with real-time data analytics and Plotly charts; four-provider LLM cascade with per-model cooldowns so it keeps running when external services hit usage limits; MCP tool server with 35+ tools; importance-ranked SQLite memory; ~2.5 s voice round-trips.",
@@ -155,7 +160,7 @@
     "adelaide": "I hold full-time working rights in Australia and I am ready to relocate to Adelaide for this role. Adelaide is the city I am focusing my career on, and I can organise my move to suit your start date. My Master by Research can be completed online, so I will be able to commit fully to the role while I continue my studies.",
     "south_australia": "I hold full-time working rights in Australia and I am ready to relocate to {city} for this role. South Australia is where I am focusing my career, and I can organise my move to suit your start date. My Master by Research can be completed online, so I will be able to commit fully to the role while I continue my studies.",
     "other": "I hold full-time working rights in Australia and I am ready to relocate to {city} for this role, and I can organise my move to suit your start date. My Master by Research can be completed online, so I will be able to commit fully to the role while I continue my studies.",
-    "home": "I hold full-time working rights in Australia and I am based in Clayton South, so I can commute to your {city} office without any relocation. My Master by Research can be completed online and around work hours, so I will be able to commit fully to the role.",
+    "home": "I hold full-time working rights in Australia and I am based in Clayton South, so I can commute to your {city} office without any relocation. My Master by Research can be completed online, so I will be able to commit fully to the role.",
     "remote": "I hold full-time working rights in Australia and I am set up to work remotely across Australian time zones. I am also happy to relocate if the role later needs me on site. My Master by Research can be completed online, so I will be able to commit fully to the role."
   }
 }
