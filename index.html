@@ -36,7 +36,7 @@
     { "@type": "CollegeOrUniversity", "name": "Melbourne Institute of Technology" },
     { "@type": "CollegeOrUniversity", "name": "Sri Lanka Institute of Information Technology (SLIIT)" }
   ],
-  "knowsAbout": ["Data Analytics", "Social Network Analysis", "Graph Modelling", "Neo4j", "Python", "Machine Learning"],
+  "knowsAbout": ["Data Analytics", "Social Network Analysis", "Graph Modelling", "Neo4j", "Python", "SQL", "Machine Learning", "Model Context Protocol (MCP)", "Prompt Engineering"],
   "sameAs": [
     "https://linkedin.com/in/althaf-rismy-9149b8447",
     "https://github.com/terracoder-123",
@@ -1976,6 +1976,7 @@
   .cert-issuer { font-family: var(--mono-font); font-size: .6rem; letter-spacing: 2.5px; text-transform: uppercase; color: #e8c040; }
   .cert-card h3 { font-size: 1rem; font-weight: 500; }
   .cert-date { font-family: var(--mono-font); font-size: .6rem; letter-spacing: 1.5px; color: var(--muted); }
+  .cert-date a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 
   /* ─── CONTACT ─── */
   #contact { background: var(--bg2); text-align: center; }
@@ -2840,7 +2841,7 @@
     <li><a href="#contact">Contact</a></li>
   </ul>
   <div class="nav-actions">
-    <a href="#" class="nav-resume" onclick="downloadResumePdf(event)"><i data-lucide="file-text"></i><span>PDF Resume</span></a>
+    <a href="Althaf_Rismy_Resume.pdf" class="nav-resume" download><i data-lucide="file-text"></i><span>PDF Resume</span></a>
     <button class="hamburger" aria-label="Menu" onclick="toggleMenu(this)">
       <span></span><span></span><span></span>
     </button>
@@ -2880,6 +2881,7 @@
   <a href="#experience" onclick="closeMenu()">Experience</a>
   <a href="#certifications" onclick="closeMenu()">Certifications</a>
   <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="Althaf_Rismy_Resume.pdf" download onclick="closeMenu()">PDF Resume</a>
 </div>
 
 <!-- HERO -->
@@ -2917,7 +2919,7 @@
         <div class="label">Technologies</div>
       </div>
       <div class="achievement-stat">
-        <div class="number">4</div>
+        <div class="number">7</div>
         <div class="label">Key Projects</div>
       </div>
       <div class="achievement-stat">
@@ -2949,7 +2951,7 @@
               <div class="stat-label">Years Research</div>
             </div>
             <div class="stat-badge stat-badge-2">
-              <div class="stat-number">4</div>
+              <div class="stat-number">7</div>
               <div class="stat-label">Key Projects</div>
             </div>
           </div>
@@ -2964,7 +2966,7 @@
             </p>
             <div class="flip-back-stats">
               <div class="flip-stat"><strong>2+</strong><span>Years Research</span></div>
-              <div class="flip-stat"><strong>4</strong><span>Major Projects</span></div>
+              <div class="flip-stat"><strong>7</strong><span>Major Projects</span></div>
               <div class="flip-stat"><strong>35+</strong><span>MCP Tools Built</span></div>
               <div class="flip-stat"><strong>1M+</strong><span>Graph Edges</span></div>
             </div>
@@ -3067,6 +3069,8 @@
         <div class="tech-logo" title="Llama"><span class="tech-icon"><i data-lucide="brain"></i></span><span class="tech-name">Llama</span></div>
         <div class="tech-logo" title="Groq"><span class="tech-icon"><i data-lucide="zap"></i></span><span class="tech-name">Groq</span></div>
         <div class="tech-logo" title="Computer Vision"><span class="tech-icon"><i data-lucide="eye"></i></span><span class="tech-name">Vision</span></div>
+        <div class="tech-logo" title="Claude"><span class="tech-icon"><i data-lucide="sparkles"></i></span><span class="tech-name">Claude</span></div>
+        <div class="tech-logo" title="PyTorch Geometric"><span class="tech-icon"><i data-lucide="flame"></i></span><span class="tech-name">PyTorch</span></div>
       </div>
     </div>
   </div>
@@ -3103,6 +3107,7 @@
         <span class="tag">SQL / MySQL</span>
         <span class="tag">Neo4j</span>
         <span class="tag">ArangoDB</span>
+        <span class="tag">SQLite</span>
         <span class="tag">Query Optimization</span>
       </div>
     </div>
@@ -3116,6 +3121,8 @@
       <div class="skill-tags">
         <span class="tag">Matplotlib</span>
         <span class="tag">Seaborn</span>
+        <span class="tag">Plotly</span>
+        <span class="tag">D3.js</span>
         <span class="tag">Vis.js</span>
         <span class="tag">Interactive Charts</span>
       </div>
@@ -3129,6 +3136,8 @@
       </div>
       <div class="skill-tags">
         <span class="tag">Scikit-Learn</span>
+        <span class="tag">PyTorch Geometric</span>
+        <span class="tag">XGBoost</span>
         <span class="tag">Pattern Recognition</span>
         <span class="tag">Predictive Models</span>
         <span class="tag">Network Analysis</span>
@@ -3144,8 +3153,12 @@
       <div class="skill-tags">
         <span class="tag">Python</span>
         <span class="tag">Java</span>
-        <span class="tag">C++</span>
+        <span class="tag">C / C++</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">FastAPI</span>
         <span class="tag">Flask</span>
+        <span class="tag">REST APIs</span>
+        <span class="tag">Git</span>
       </div>
     </div>
     <div class="skill-card">
@@ -3162,6 +3175,17 @@
         <span class="tag">AI Research</span>
       </div>
     </div>
+    <div class="skill-card" style="grid-column: 1 / -1;">
+      <div class="skill-card-label">AI &amp; LLM Tools</div>
+      <h3>Working with LLMs</h3>
+      <div class="skill-tags">
+        <span class="tag">Claude</span>
+        <span class="tag">MCP Servers</span>
+        <span class="tag">LLM API Integration</span>
+        <span class="tag">Prompt Engineering</span>
+        <span class="tag">Databricks (Fundamentals)</span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -3171,6 +3195,30 @@
   <h2 class="section-title reveal">Analytics &amp;<br>Research Work</h2>
 
   <div class="project-list">
+    <div class="project-card" data-project="fx-payment-planner" tabindex="0" role="button" aria-label="Open case study: FX Payment Planner">
+      <div>
+        <div class="project-meta">2026 – Present · Personal Project</div>
+        <h3>FX Payment Planner — Currency Planning Web App</h3>
+        <ul class="project-bullets">
+          <li>Built and launched a live web app that helps importers decide when to buy foreign currency for supplier invoices, and shows the margin their bank charges.</li>
+          <li>Backtested its buying plans on 10+ years of daily exchange rates, and ran 62 hypothesis tests with correction for multiple testing.</li>
+          <li>Runs on scheduled data jobs with 100+ automated tests, deployed through GitHub Actions.</li>
+        </ul>
+        <div class="skill-tags" style="margin-top:1.2rem;">
+          <span class="tag">Python</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">React</span>
+          <span class="tag">Firebase</span>
+          <span class="tag">Backtesting</span>
+          <span class="tag">Hypothesis Testing</span>
+        </div>
+        <div class="project-actions" style="margin-top:1.2rem;">
+          <a href="https://fx-payment-planner-afd7.web.app" target="_blank" rel="noopener" class="project-link"><i data-lucide="external-link"></i><span>Live Site</span></a>
+        </div>
+      </div>
+      <span class="project-badge badge-dev">Dev</span>
+    </div>
+
     <div class="project-card" data-project="ai-skills-lab" tabindex="0" role="button" aria-label="Open case study: AI Skills Lab">
       <div>
         <div class="project-meta">2026 · Personal Project</div>
@@ -3188,7 +3236,7 @@
           <span class="tag">SEO</span>
         </div>
         <div class="project-actions" style="margin-top:1.2rem;">
-          <a href="https://ai-skills-lab-ar26.web.app" target="_blank" rel="noopener" class="project-link"><i data-lucide="external-link"></i><span>Live Site</span></a>
+          <a href="https://ai-skills-lab.online/learn" target="_blank" rel="noopener" class="project-link"><i data-lucide="external-link"></i><span>Live Site</span></a>
           <a href="https://github.com/terracoder-123/ai-skills-lab" target="_blank" rel="noopener" class="project-link"><i data-lucide="github"></i><span>View Code</span></a>
         </div>
       </div>
@@ -3200,7 +3248,7 @@
         <div class="project-meta">2026 · Personal Project</div>
         <h3>GNN Churn Prediction — Graph Neural Network on Telco Data</h3>
         <ul class="project-bullets">
-          <li>Modelled telecom customers as nodes in a call-relationship graph and trained a GraphSAGE model (PyTorch Geometric) to predict churn from neighbour influence.</li>
+          <li>Modelled telecom customers as nodes in a graph, with simulated links between them, and trained a GraphSAGE model (PyTorch Geometric) to predict churn from neighbour influence.</li>
           <li>Compared it against an XGBoost baseline that sees no graph context.</li>
           <li>Served predictions through a FastAPI backend with a React and D3 dashboard.</li>
         </ul>
@@ -3420,6 +3468,21 @@
 
   <div class="cert-list">
     <div class="cert-card reveal">
+      <div class="cert-issuer">Anthropic · Claude Academy</div>
+      <h3>Build an MCP Server</h3>
+      <div class="cert-date">Dec 2026 · <a href="https://academy.claude.com/verify/57c656e1a62201b9456d8ce9a218f76a" target="_blank" rel="noopener">Verify badge</a></div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-issuer">Anthropic · Claude Academy</div>
+      <h3>Claude 101</h3>
+      <div class="cert-date">Dec 2026 · <a href="https://academy.claude.com/verify/7497316bb43d59a5fd2fe0d233ba3e05" target="_blank" rel="noopener">Verify badge</a></div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-issuer">Databricks</div>
+      <h3>Databricks Fundamentals Accreditation</h3>
+      <div class="cert-date">Nov 2026</div>
+    </div>
+    <div class="cert-card reveal">
       <div class="cert-issuer">University of Moratuwa</div>
       <h3>Web Development — Web Design for Beginners</h3>
       <div class="cert-date">Oct 2022 · ID: ejuZggL9W0</div>
@@ -3465,7 +3528,7 @@
 <footer>
   <canvas class="matrix-canvas" id="matrixCanvas"></canvas>
   <div class="foot-brand">ALTHAF RISMY</div>
-  <div class="foot-copy">© 2025 · Data Analyst · Melbourne, Australia</div>
+  <div class="foot-copy">© 2026 · Data Analyst · Melbourne, Australia</div>
 </footer>
 
 <div class="mobile-sticky-bar" aria-label="Quick contact actions">
@@ -3974,108 +4037,6 @@
     });
   });
 
-
-</script>
-
-<script>
-  // Resume download function
-  function downloadResumePdf(e) {
-    e.preventDefault();
-
-    function escapePdfText(text) {
-      return String(text).replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
-    }
-
-    function addPdfLine(stream, text, font, size, leading) {
-      return stream + `/${font} ${size} Tf\n${leading} TL\n(${escapePdfText(text)}) Tj\nT*\n`;
-    }
-
-    let content = 'BT\n1 0 0 1 48 790 Tm\n';
-    const lines = [
-      { text: 'ALTHAF RISMY', font: 'F2', size: 20, leading: 24 },
-      { text: 'Data Analyst & AI Researcher', font: 'F1', size: 11, leading: 14 },
-      { text: 'Melbourne, Australia', font: 'F1', size: 10, leading: 13 },
-      { text: 'Email: althafrismy01@gmail.com', font: 'F1', size: 10, leading: 13 },
-      { text: 'LinkedIn: linkedin.com/in/althaf-rismy-9149b8447', font: 'F1', size: 10, leading: 13 },
-      { text: 'GitHub: github.com/terracoder-123/jarvis', font: 'F1', size: 10, leading: 13 },
-      { text: '', font: 'F1', size: 10, leading: 12 },
-      { text: 'PROFESSIONAL SUMMARY', font: 'F2', size: 12, leading: 16 },
-      { text: 'Results-oriented Data Analyst with 2+ years of research experience.', font: 'F1', size: 10, leading: 13 },
-      { text: 'Specializes in graph modeling, social network analysis, and AI solutions.', font: 'F1', size: 10, leading: 13 },
-      { text: 'Currently pursuing Master by Research in Data Analytics at MIT Australia.', font: 'F1', size: 10, leading: 13 },
-      { text: '', font: 'F1', size: 10, leading: 12 },
-      { text: 'KEY EXPERTISE', font: 'F2', size: 12, leading: 16 },
-      { text: 'Data Analysis: Python, Pandas, NumPy, data cleaning, exploratory analysis', font: 'F1', size: 10, leading: 13 },
-      { text: 'Databases: SQL, MySQL, Neo4j, ArangoDB', font: 'F1', size: 10, leading: 13 },
-      { text: 'Visualization: Matplotlib, Seaborn, Vis.js, Plotly', font: 'F1', size: 10, leading: 13 },
-      { text: 'Machine Learning: Scikit-Learn, pattern recognition, predictive models', font: 'F1', size: 10, leading: 13 },
-      { text: 'AI/ML: Whisper, Llama, Groq, computer vision', font: 'F1', size: 10, leading: 13 },
-      { text: '', font: 'F1', size: 10, leading: 12 },
-      { text: 'KEY PROJECTS', font: 'F2', size: 12, leading: 16 },
-      { text: 'Graph Representation of Personal & Criminal Networks', font: 'F1', size: 10, leading: 13 },
-      { text: '- Social Network Analysis with Neo4j and ArangoDB', font: 'F1', size: 10, leading: 13 },
-      { text: '- Community detection and centrality measures', font: 'F1', size: 10, leading: 13 },
-      { text: 'MovieGraph - Graph-Based Recommendation System', font: 'F1', size: 10, leading: 13 },
-      { text: '- Flask backend, Vis.js frontend, TMDb API integration', font: 'F1', size: 10, leading: 13 },
-      { text: 'J.A.R.V.I.S. - Voice-First Multi-Modal AI Assistant', font: 'F1', size: 10, leading: 13 },
-      { text: '- Python, FastAPI, MCP, Whisper, Llama-4-Scout', font: 'F1', size: 10, leading: 13 },
-      { text: '- 35+ tools, LLM cascade, real-time HUD', font: 'F1', size: 10, leading: 13 },
-      { text: '', font: 'F1', size: 10, leading: 12 },
-      { text: 'EDUCATION', font: 'F2', size: 12, leading: 16 },
-      { text: 'Master by Research - Data Analytics, MIT Australia (2026-Present)', font: 'F1', size: 10, leading: 13 },
-      { text: 'Bachelor of Data Analytics, MIT Australia (2023-2025)', font: 'F1', size: 10, leading: 13 },
-      { text: 'BSc IT (Data Science) Diploma, SLIIT (2021-2022)', font: 'F1', size: 10, leading: 13 },
-      { text: '', font: 'F1', size: 10, leading: 12 },
-      { text: 'EXPERIENCE', font: 'F2', size: 12, leading: 16 },
-      { text: 'BCG / Forage - GenAI Job Simulation', font: 'F1', size: 10, leading: 13 },
-      { text: 'Commonwealth Bank / Forage - Data Science Simulation', font: 'F1', size: 10, leading: 13 },
-      { text: 'Lions Club International - Community Volunteer', font: 'F1', size: 10, leading: 13 },
-      { text: '', font: 'F1', size: 10, leading: 12 },
-      { text: 'CERTIFICATIONS', font: 'F2', size: 12, leading: 16 },
-      { text: 'Web Development - Web Design for Beginners', font: 'F1', size: 10, leading: 13 },
-      { text: 'Python for Beginners', font: 'F1', size: 10, leading: 13 }
-    ];
-
-    lines.forEach(line => {
-      content = addPdfLine(content, line.text, line.font, line.size, line.leading);
-    });
-    content += 'ET';
-
-    const objects = [];
-    function addObject(number, body) {
-      objects[number] = `${number} 0 obj\n${body}\nendobj\n`;
-    }
-
-    addObject(1, '<< /Type /Catalog /Pages 2 0 R >>');
-    addObject(2, '<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
-    addObject(3, '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>');
-    addObject(4, '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
-    addObject(5, '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>');
-    addObject(6, `<< /Length ${content.length} >>\nstream\n${content}\nendstream`);
-
-    let pdf = '%PDF-1.4\n';
-    const offsets = [0];
-    for (let i = 1; i < objects.length; i += 1) {
-      offsets[i] = pdf.length;
-      pdf += objects[i];
-    }
-    const xrefStart = pdf.length;
-    pdf += `xref\n0 ${objects.length}\n0000000000 65535 f \n`;
-    for (let i = 1; i < objects.length; i += 1) {
-      pdf += `${String(offsets[i]).padStart(10, '0')} 00000 n \n`;
-    }
-    pdf += `trailer\n<< /Size ${objects.length} /Root 1 0 R >>\nstartxref\n${xrefStart}\n%%EOF`;
-
-    const blob = new Blob([pdf], { type: 'application/pdf' });
-    const url = window.URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'Althaf_Rismy_Resume.pdf';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    setTimeout(() => window.URL.revokeObjectURL(url), 1000);
-  }
 
 </script>
 
@@ -5203,6 +5164,24 @@
         stack: ['Windows Server 2022','Active Directory','DNS','DHCP','Group Policy','Backup'],
         actions: [],
       },
+      'fx-payment-planner': {
+        eyebrow: '// CASE STUDY · PERSONAL',
+        title: 'FX Payment Planner — Currency Planning Web App',
+        overview: 'A live web app that helps importers plan when to buy foreign currency for supplier invoices, and see what their bank charges on each purchase.',
+        problem: 'A business that pays overseas suppliers has to choose when to buy the currency, and its bank\'s margin is easy to miss. Many tools only show today\'s rate.',
+        approach: [
+          'Replays each buying plan on 10+ years of that currency pair\'s daily rates and suggests one within the risk limit the user sets.',
+          'Ran 62 hypothesis tests with Holm correction on the buying rules, and reported that none was significantly better.',
+          'Compares 10 forecasting models in weekly replays, scored on how well their ranges held. A new model has to score better over two time periods before it goes live.',
+          'Logs forecasts every weekday before the outcome is known, then scores them.',
+        ],
+        outcome: 'A live app with user accounts, scheduled jobs, email alerts, daily backups and 100+ automated tests. It shows likely ranges and does not promise savings.',
+        lessons: 'Correcting for multiple tests matters: rules that looked better one at a time did not hold up once all the tests were counted.',
+        stack: ['Python','FastAPI','NumPy','SQLite','React','Firebase','GitHub Actions'],
+        actions: [
+          { label: '<i data-lucide="external-link"></i><span>Live Site</span>', url: 'https://fx-payment-planner-afd7.web.app', primary: true },
+        ],
+      },
       'ai-skills-lab': {
         eyebrow: '// CASE STUDY · PERSONAL',
         title: 'AI Skills Lab — Free Course on Safe AI & Better Prompts',
@@ -5218,7 +5197,7 @@
         lessons: 'Keeping everything static and client-side made the site cheap to host and easy to keep private, and a build step for the SEO pages keeps content and search pages in sync.',
         stack: ['JavaScript','Three.js','WebGL','Firebase Hosting','GitHub Pages','SEO'],
         actions: [
-          { label: '<i data-lucide="external-link"></i><span>Live Site</span>', url: 'https://ai-skills-lab-ar26.web.app', primary: true },
+          { label: '<i data-lucide="external-link"></i><span>Live Site</span>', url: 'https://ai-skills-lab.online/learn', primary: true },
           { label: '<i data-lucide="github"></i><span>View Code</span>', url: 'https://github.com/terracoder-123/ai-skills-lab' },
         ],
       },
@@ -5228,7 +5207,7 @@
         overview: 'A churn-prediction project that uses a Graph Neural Network so each customer\'s prediction can draw on the people they are connected to.',
         problem: 'Churn spreads socially: a customer whose contacts are leaving is more likely to leave. A traditional model treats each customer independently and cannot see that signal.',
         approach: [
-          'Built a customer graph from the Telco data, with edges representing call relationships.',
+          'Built a customer graph from the Telco data. The public dataset has no call records, so the links between customers are simulated.',
           'Trained a GraphSAGE model in PyTorch Geometric that aggregates neighbour features.',
           'Kept an XGBoost model with no graph context as the baseline for comparison.',
           'Exposed the model through a FastAPI backend and a React and D3 dashboard.',
