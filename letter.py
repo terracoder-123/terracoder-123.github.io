@@ -13,7 +13,7 @@ specific to the job:
     "paragraphs": ["opening ...", "skills ...", "project evidence ..."],
     "closing": "optional; defaults to the standard closing below",
     "city": "optional override, e.g. Wollongong",
-    "relocation": "optional override: adelaide | south_australia | other | home | remote"
+    "relocation": "optional override: adelaide | south_australia | other | home | home_site | remote"
   }
 
 The relocation / working-rights paragraph is added automatically from

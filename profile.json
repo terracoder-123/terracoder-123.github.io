@@ -129,7 +129,9 @@
       "Java, C, C++",
       "Windows Server 2022, Active Directory, DNS, DHCP",
       "PyTorch Geometric, XGBoost (GNN churn project)",
-      "React, JavaScript, Firebase, GitHub Actions (FX Payment Planner, AI Skills Lab)"
+      "React, JavaScript, Firebase, REST APIs, Git, GitHub Actions (FX Payment Planner, AI Skills Lab)",
+      "AI and LLM tools: Claude, MCP servers, LLM API integration, prompt engineering (J.A.R.V.I.S., FX Payment Planner, Claude Academy courses)",
+      "Databricks: fundamentals only"
     ],
     "projects": [
       "FX Payment Planner (personal project, 2026 - present, live at fx-payment-planner-afd7.web.app): web app that helps importers decide when to buy foreign currency for supplier invoices and shows the margin their bank charges. Buying plans backtested on 10+ years of daily exchange rates; extra signals tested on both halves of the history before use. Python (FastAPI, NumPy), React, Firebase; user access, scheduled daily jobs, email alerts, daily database backups with a documented restore process, 100+ automated tests, GitHub Actions deployments. It does not predict rates or guarantee savings; never say it does, and do not claim user numbers.",
@@ -167,6 +169,7 @@
     "south_australia": "I hold full-time working rights in Australia and I am ready to relocate to {city} for this role. South Australia is where I am focusing my career, and I can organise my move to suit your start date. My Master by Research can be completed online, so I will be able to commit fully to the role while I continue my studies.",
     "other": "I hold full-time working rights in Australia and I am ready to relocate to {city} for this role, and I can organise my move to suit your start date. My Master by Research can be completed online, so I will be able to commit fully to the role while I continue my studies.",
     "home": "I hold full-time working rights in Australia and I am based in Clayton South, so I can commute to your {city} office without any relocation. My Master by Research can be completed online, so I will be able to commit fully to the role.",
+    "home_site": "I hold full-time working rights in Australia and I am based in Clayton South, so I can travel to {city} without any relocation. My Master by Research can be completed online, so I will be able to commit fully to the role.",
     "remote": "I hold full-time working rights in Australia and I am set up to work remotely across Australian time zones. I am also happy to relocate if the role later needs me on site. My Master by Research can be completed online, so I will be able to commit fully to the role."
   }
 }
