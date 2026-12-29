@@ -898,5 +898,65 @@
     "company": "Mineral Resources",
     "location": "Osborne Park WA",
     "url": "https://to.indeed.com/aav7jpvndrpc"
+  },
+  {
+    "key": "service desk analyst|bolton clarke",
+    "date": "2026-12-30",
+    "status": "letter",
+    "source": "indeed",
+    "title": "Service Desk Analyst",
+    "company": "Bolton Clarke",
+    "location": "Forest Hill VIC",
+    "url": "https://boltonclarke.wd105.myworkdayjobs.com/en-US/Careers/job/Eastern-Suburbs-Melbourne-VIC/Service-Desk-Analyst_JR003985-1"
+  },
+  {
+    "key": "application support analyst | level 1|munro footwear group",
+    "date": "2026-12-30",
+    "status": "letter",
+    "source": "indeed",
+    "title": "Application Support Analyst | Level 1",
+    "company": "Munro Footwear Group",
+    "location": "Melbourne VIC",
+    "url": "https://munrofootweargroup.springboard.com.au/jobs/MFG-1962826"
+  },
+  {
+    "key": "graduate consultant - data & analytics - melbourne|synogize",
+    "date": "2026-12-30",
+    "status": "letter",
+    "source": "indeed",
+    "title": "Graduate Consultant - Data & Analytics - Melbourne",
+    "company": "Synogize",
+    "location": "South Melbourne VIC",
+    "url": "https://employmenthero.com/jobs/position/synogize-graduate-consultant-data-analytics-melbourne-v1fe1/"
+  },
+  {
+    "key": "l1 it support engineer|the missing link",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "source": "indeed",
+    "title": "L1 IT Support Engineer",
+    "company": "The Missing Link",
+    "location": "Brisbane QLD",
+    "url": "https://apply.workable.com/the-missing-link/j/D794839AB2"
+  },
+  {
+    "key": "business performance analyst|metcash",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "source": "indeed",
+    "title": "Business Performance Analyst",
+    "company": "Metcash",
+    "location": "Heatherton VIC",
+    "url": "https://careers.metcash.com/job/Heatherton-Business-Performance-Analyst-VIC/1371989966/"
+  },
+  {
+    "key": "business data analyst|centorrino technologies",
+    "date": "2026-12-30",
+    "status": "skipped",
+    "source": "indeed",
+    "title": "Business Data Analyst",
+    "company": "Centorrino Technologies",
+    "location": "Remote",
+    "url": "https://apply.workable.com/centorrino-technologies/j/FE0C3C0CCA"
   }
 ]

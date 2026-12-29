@@ -131,7 +131,8 @@
       "PyTorch Geometric, XGBoost (GNN churn project)",
       "React, JavaScript, Firebase, REST APIs, Git, GitHub Actions (FX Payment Planner, AI Skills Lab)",
       "AI and LLM tools: Claude, MCP servers, LLM API integration, prompt engineering (J.A.R.V.I.S., FX Payment Planner, Claude Academy courses)",
-      "Databricks: fundamentals only"
+      "Databricks: fundamentals only",
+      "Can work evenings and weekends (confirmed 30 Dec 2026)"
     ],
     "projects": [
       "FX Payment Planner (personal project, 2026 - present, live at fx-payment-planner-afd7.web.app): web app that helps importers decide when to buy foreign currency for supplier invoices and shows the margin their bank charges. Buying plans backtested on 10+ years of daily exchange rates; extra signals tested on both halves of the history before use. Python (FastAPI, NumPy), React, Firebase; user access, scheduled daily jobs, email alerts, daily database backups with a documented restore process, 100+ automated tests, GitHub Actions deployments. It does not predict rates or guarantee savings; never say it does, and do not claim user numbers.",
