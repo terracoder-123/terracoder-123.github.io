@@ -134,11 +134,16 @@
     "projects": [
       "FX Payment Planner (personal project, 2026 - present, live at fx-payment-planner-afd7.web.app): web app that helps importers decide when to buy foreign currency for supplier invoices and shows the margin their bank charges. Buying plans backtested on 10+ years of daily exchange rates; extra signals tested on both halves of the history before use. Python (FastAPI, NumPy), React, Firebase; user access, scheduled daily jobs, email alerts, daily database backups with a documented restore process, 100+ automated tests, GitHub Actions deployments. It does not predict rates or guarantee savings; never say it does, and do not claim user numbers.",
       "AI Skills Lab (personal project, 2026, live at ai-skills-lab.online/learn): free online course on using AI safely and writing better prompts, 24 lessons across 4 levels with 72 quiz questions, practice games, a prompt builder and an in-browser AI tutor. Plain-language lessons on private information, AI scams, deepfakes and checking AI answers. JavaScript, Three.js, Firebase Hosting. Do not claim learner numbers.",
-      "GNN Churn Prediction (personal project, 2026, github.com/terracoder-123/gnn-churn-portfolio): telecom customers modelled as a call-relationship graph; GraphSAGE model (PyTorch Geometric) to predict churn with an XGBoost baseline for comparison; FastAPI backend with a React and D3 dashboard. Do not quote accuracy figures.",
+      "GNN Churn Prediction (personal project, 2026, github.com/terracoder-123/gnn-churn-portfolio): telecom customers modelled as a graph with simulated links (the public dataset has no call records); GraphSAGE model (PyTorch Geometric) to predict churn with an XGBoost baseline for comparison; FastAPI backend with a React and D3 dashboard. Do not quote accuracy figures.",
       "Capstone research (MIT, Jul 2024 - Jul 2025): graph representation of personal and criminal networks. Social network analysis in Neo4j and ArangoDB; community detection and degree/betweenness/closeness centrality to find influential nodes and hidden structures; findings communicated to a non-technical audience.",
       "MovieGraph (MIT, 2024 - 2025): graph-based movie discovery and recommendation system. Python Flask backend, live TMDb API data, interactive Vis.js visualisation, pathfinding algorithms for a foundational recommendation engine.",
       "J.A.R.V.I.S. (personal project): voice-first multi-modal AI assistant in Python with real-time data analytics and Plotly charts; four-provider LLM cascade with per-model cooldowns so it keeps running when external services hit usage limits; MCP tool server with 35+ tools; importance-ranked SQLite memory; ~2.5 s voice round-trips.",
       "System administration and infrastructure design (MIT, Mar 2024): scalable IT infrastructure on Windows Server 2022 Datacenter with DNS, DHCP, Active Directory and a dedicated backup server."
+    ],
+    "certifications": [
+      "Claude 101 course completion badge, Claude Academy (Anthropic), Dec 2026 (academy.claude.com/verify/7497316bb43d59a5fd2fe0d233ba3e05). It is a course badge: never write 'Anthropic Certified' or 'Claude Certified'.",
+      "Databricks Fundamentals Accreditation, Databricks, Nov 2026. It covers the basics only.",
+      "Web Design for Beginners (Oct 2022) and Python for Beginners (Mar 2022), University of Moratuwa."
     ],
     "simulations": [
       "Commonwealth Bank Introduction to Data Science job simulation (Forage, Feb 2025): built data engineering pipelines to aggregate and extract insights; applied data anonymisation for privacy compliance.",
@@ -149,7 +154,7 @@
     ],
     "do_not_claim": [
       "paid or commercial work experience as a data analyst",
-      "Power BI, Tableau, Snowflake, Azure, AWS, GCP, dbt or Databricks experience (say you are keen to apply your Python/SQL visualisation skills to them instead)",
+      "Power BI, Tableau, Snowflake, Azure, AWS, GCP or dbt experience, or hands-on Databricks work beyond the Fundamentals Accreditation (say you are keen to apply your Python/SQL visualisation skills to them instead)",
       "any number of years of experience",
       "Australian citizenship, permanent residency or a security clearance",
       "a specific start date or relocation at own expense (not confirmed)"

@@ -71,7 +71,7 @@ PROJECTS = {
         "it": ["Built and launched a free online course (JavaScript, Firebase Hosting) with 24 lessons and 72 quiz questions.",
                "Wrote plain-language lessons on protecting private information, spotting AI scams and deepfakes, and checking AI answers."]}),
     "gnnchurn": ("GNN Churn Prediction – Graph Neural Network on Telco Data", "2026", "Personal Project", {
-        "data": ["Modelled telecom customers as a call-relationship graph and trained a GraphSAGE model (PyTorch Geometric) to predict churn, with an XGBoost baseline for comparison.",
+        "data": ["Modelled telecom customers as a graph, with simulated links between them, and trained a GraphSAGE model (PyTorch Geometric) to predict churn, with an XGBoost baseline for comparison.",
                  "Served predictions through a FastAPI backend with a React and D3 dashboard."]}),
     "capstone": ("Graph Representation of Personal & Criminal Networks", "Jul 2024 – Jul 2025", "MIT Australia – Capstone Research Project", {
         "data": ["Conducted Social Network Analysis (SNA) to identify structural patterns and relationships in complex criminal datasets.",
@@ -98,7 +98,9 @@ SIMULATIONS = [
      ["Developed an AI-powered financial chatbot using Python and the pandas library.",
       "Interpreted financial data from 10-K/10-Q reports using rule-based logic to deliver user-friendly financial insights."]),
 ]
-CERTIFICATIONS = [
+CERTIFICATIONS = [  # newest first; an entry may be (text, address) to add a clickable link
+    ("Claude 101  |  Claude Academy (Anthropic)  |  Dec 2026", "academy.claude.com/verify/7497316bb43d59a5fd2fe0d233ba3e05"),
+    "Databricks Fundamentals Accreditation  |  Databricks  |  Nov 2026",
     "Web Development – Web Design for Beginners  |  University of Moratuwa  |  Oct 2022  |  Credential ID: ejuZggL9W0",
     "Python for Beginners  |  University of Moratuwa  |  Mar 2022",
 ]
@@ -225,7 +227,12 @@ def build(path, tailor=None):
 
     heading(doc, "Certifications")
     for line in CERTIFICATIONS:
-        run(para(doc, after=1), line)
+        text, address = line if isinstance(line, tuple) else (line, None)
+        p = para(doc, after=1)
+        run(p, text)
+        if address:
+            run(p, "  |  ")
+            link(p, address, size=9)
 
     heading(doc, "Volunteering & Community Involvement")
     entry(doc, "Member", "Ongoing", "Lions Club International",
