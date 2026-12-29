@@ -99,7 +99,8 @@ SIMULATIONS = [
       "Interpreted financial data from 10-K/10-Q reports using rule-based logic to deliver user-friendly financial insights."]),
 ]
 CERTIFICATIONS = [  # newest first; an entry may be (text, address) to add a clickable link
-    ("Claude 101  |  Claude Academy (Anthropic)  |  Dec 2026", "academy.claude.com/verify/7497316bb43d59a5fd2fe0d233ba3e05"),
+    ("Build an MCP Server course  |  Anthropic  |  Dec 2026", "academy.claude.com/verify/57c656e1a62201b9456d8ce9a218f76a"),
+    ("Claude 101 course  |  Anthropic  |  Dec 2026", "academy.claude.com/verify/7497316bb43d59a5fd2fe0d233ba3e05"),
     "Databricks Fundamentals Accreditation  |  Databricks  |  Nov 2026",
     "Web Development – Web Design for Beginners  |  University of Moratuwa  |  Oct 2022  |  Credential ID: ejuZggL9W0",
     "Python for Beginners  |  University of Moratuwa  |  Mar 2022",
