@@ -11,6 +11,8 @@ tailor.json may set any of:
   "projects":  ordered keys from PROJECTS, e.g. ["sysadmin", "fxplanner", "aiskills"]
   "variant":   "data" or "it" (picks project bullet wording)
   "drop_alevel": true to leave out the school entry (saves space)
+  "certs_first": true to put Certifications straight after Education (page 1)
+  "bullets":   {"project key": ["...", ...]} to reword one project for this job
 
 Only facts from Althaf's own resume and portfolio are used. The phone number is
 read from the APPLICANT_PHONE environment variable so it never lands in the repo.
@@ -175,6 +177,17 @@ def entry(doc, title, date, sub, bullets=(), address=None):
         run(bp, b, size=10)
 
 
+def certifications(doc):
+    heading(doc, "Certifications")
+    for line in CERTIFICATIONS:
+        text, address = line if isinstance(line, tuple) else (line, None)
+        p = para(doc, after=1)
+        run(p, text)
+        if address:
+            run(p, "  |  ")
+            link(p, address, size=9)
+
+
 def build(path, tailor=None):
     t = tailor or {}
     variant = t.get("variant", "data")
@@ -213,6 +226,9 @@ def build(path, tailor=None):
             continue
         entry(doc, title, date, school)
 
+    if t.get("certs_first"):
+        certifications(doc)
+
     heading(doc, "Technical Skills")
     for label, value in t.get("skills", SKILLS):
         p = para(doc, after=1)
@@ -222,20 +238,15 @@ def build(path, tailor=None):
     heading(doc, "Key Projects")
     for key in t.get("projects", ["fxplanner", "gnnchurn", "aiskills", "capstone", "sysadmin"]):
         title, date, sub, bullets = PROJECTS[key]
-        entry(doc, title, date, sub, bullets.get(variant) or bullets["data"], LINKS.get(key))
+        bullets = t.get("bullets", {}).get(key) or bullets.get(variant) or bullets["data"]
+        entry(doc, title, date, sub, bullets, LINKS.get(key))
 
     heading(doc, "Professional Development – Job Simulations (Forage)")
     for title, date, sub, bullets in SIMULATIONS:
         entry(doc, title, date, sub, bullets)
 
-    heading(doc, "Certifications")
-    for line in CERTIFICATIONS:
-        text, address = line if isinstance(line, tuple) else (line, None)
-        p = para(doc, after=1)
-        run(p, text)
-        if address:
-            run(p, "  |  ")
-            link(p, address, size=9)
+    if not t.get("certs_first"):
+        certifications(doc)
 
     heading(doc, "Volunteering & Community Involvement")
     entry(doc, "Member", "Ongoing", "Lions Club International",
