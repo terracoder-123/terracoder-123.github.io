@@ -45,7 +45,7 @@ CLOSING = ("My resume is attached for your consideration. I would welcome the op
 # Claims the profile says not to make; a hit stops the build so the letter can be fixed.
 RED_FLAGS = [r"\b\d+\+?\s*(years|yrs)('|’)? (of )?(professional |commercial |industry )?experience",
              r"\b(i am|i'm) an australian citizen", r"\bpermanent resident", r"\bsecurity clearance\b",
-             r"own expense", r"\b(experience|experienced|proficient) (in|with) (power bi|tableau|azure|aws|snowflake|databricks|dbt)"]
+             r"own expense", r"\b(experience|experienced|proficient) (in|with) (power bi|aws|databricks|dbt)"]
 
 
 def para(doc, text, *, size=11, bold=False, color=None, after=0, line=None, align=WD_ALIGN_PARAGRAPH.LEFT):

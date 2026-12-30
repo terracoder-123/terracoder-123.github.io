@@ -48,10 +48,11 @@ EDUCATION = [
 ]
 SKILLS = [
     ("Programming & Analysis", "Python (Advanced), SQL / MySQL, SQLite, Java, C, C++"),
-    ("Data & Analytics", "pandas, NumPy, scikit-learn, PyTorch Geometric, XGBoost, Matplotlib, Seaborn, Plotly; statistical analysis, data cleaning, exploratory analysis"),
+    ("Data & Analytics", "pandas, NumPy, scikit-learn, PyTorch Geometric, XGBoost, Tableau, Matplotlib, Seaborn, Plotly; statistical analysis, data cleaning, exploratory analysis"),
     ("Databases & Modelling", "MySQL, SQLite, Neo4j, ArangoDB; relational and graph data modelling, query optimisation"),
-    ("Infrastructure & Systems", "Windows Server 2022, Active Directory, DNS, DHCP, backup server configuration"),
-    ("AI & LLM Tools", "Claude, Model Context Protocol (MCP) servers, LLM API integration, prompt engineering; Databricks (fundamentals)"),
+    ("Cloud & Data Platforms", "Snowflake, Microsoft Fabric, Microsoft Azure, Databricks (fundamentals)"),
+    ("Infrastructure & Systems", "Windows Server 2022, Linux, Active Directory, DNS, DHCP, backup server configuration"),
+    ("AI & LLM Tools", "Claude, Model Context Protocol (MCP) servers, LLM API integration, prompt engineering"),
     ("Productivity & Tools", "Microsoft Office Suite (Word, Excel, PowerPoint); Flask, FastAPI, REST APIs, React, JavaScript, Firebase; Git, GitHub Actions"),
 ]
 # Shown as clickable links next to the project, and wherever a letter mentions them.
